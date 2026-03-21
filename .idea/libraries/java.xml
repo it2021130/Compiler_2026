@@ -1,0 +1,25 @@
+<component name="libraryTable">
+  <library name="java">
+    <CLASSES />
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-interpreter/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-interpreter/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-java-minijava/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-java-minijava/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-java/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-java/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-lcalc/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/cup-lcalc/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/simple/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/simple/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/standalone/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/zero-reader/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/examples/zero-reader/src/test/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/src/generated/cup" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/src/generated/jflex" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/src/main/java" />
+      <root url="file://$PROJECT_DIR$/../Documents/jflex-1.9.1/src/test/java" />
+    </SOURCES>
+  </library>
+</component>
