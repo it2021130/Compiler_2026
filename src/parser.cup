@@ -20,4 +20,4 @@ non terminal program, dummy;
 start with program;
 
 program ::= dummy ;
-dummy   ::= ; // Προσωρινός κανόνας για να κάνει compile
+dummy   ::= ;
