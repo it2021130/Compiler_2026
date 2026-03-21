@@ -1,0 +1,23 @@
+package tony; // Προσαρμόστε το πακέτο αν χρειάζεται
+
+import java_cup.runtime.*;
+
+///// Terminals (tokens που επιστρέφει ο Lexer)
+terminal AND, BOOL, CHAR, DECL, DEF, ELSE, ELSIF, END, EXIT, FALSE, FOR, HEAD, IF, INT, LIST, MOD, NEW, NIL, NIL_TEST, NOT, OR, REF, RETURN, SKIP, TAIL, TRUE;
+terminal PLUS, MINUS, TIMES, DIVIDE, HASH, EQ, NEQ, LT, GT, LEQ, GEQ;
+terminal LPAREN, RPAREN, LBRACKET, RBRACKET, COMMA, SEMICOLON, COLON, ASSIGN;
+terminal String ID;
+terminal Integer INT_CONST;
+terminal Character CHAR_CONST;
+terminal String STRING_LITERAL;
+
+
+
+/////////////// Non terminals (θα τα χρησιμοποιήσουμε στο 2ο παραδοτέο)
+non terminal program, dummy;
+
+// Το σημείο έναρξης της γραμματικής
+start with program;
+
+program ::= dummy ;
+dummy   ::= ; // Προσωρινός κανόνας για να κάνει compile

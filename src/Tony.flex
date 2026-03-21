@@ -1,4 +1,4 @@
-package tony.lexer;
+package tony;
 import java_cup.runtime.*;
 
 %%
@@ -16,26 +16,50 @@ import java_cup.runtime.*;
 Identifier = [a-zA-Z][a-zA-Z0-0_?]*
 Integer    = [0-9]+
 Whitespace = [ \t\r\n]+
-
 %state COMMENT
-
 %%
 
 
-
-
-
-
-
-
 <YYINITIAL> {
-  /// ta Keywords
-  "def"      { return new Symbol(sym.DEF); }
-  "int"      { return new Symbol(sym.INT); }
-  "ref"      { return new Symbol(sym.REF); }
-  "if"       { return new Symbol(sym.IF); }
+  //Τις λέξεις κλειδιά, οι οποίες είναι οι παρακάτω:
 
-        /// Τελεστές
+    "def"   {return new Symbol(sym.DEF);}
+    "return"   {return new Symbol(sym.RETURN);}
+
+    "and"  {return new Symbol(sym.AND);}
+    "or"  {return new Symbol(sym.OR);}
+    "not"  {return new Symbol(sym.NOT);}
+
+    "for"  {return new Symbol(sym.FOR);}
+    "if"  {return new Symbol(sym.IF);}
+    "else"  {return new Symbol(sym.ELSE);}
+    "elsif"  {return new Symbol(sym.ELSIF);}
+
+    "bool"  {return new Symbol(sym.BOOL);}
+    "char"  {return new Symbol(sym.CHAR);}
+    "int"  {return new Symbol(sym.INT);}
+
+    "true"  {return new Symbol(sym.TRUE);}
+    "false"  {return new Symbol(sym.FALSE);}
+
+    "decl"  {return new Symbol(sym.DECL);}
+    "exit"  {return new Symbol(sym.EXIT);}
+    "list"  {return new Symbol(sym.LIST);}
+    "mod"  {return new Symbol(sym.MOD);}
+    "new"  {return new Symbol(sym.NEW);}
+    "nil"  {return new Symbol(sym.NIL);}
+    "nil?"  {return new Symbol(sym.NIL?);}
+    "ref"  {return new Symbol(sym.REF);}
+    "skip"  {return new Symbol(sym.SKIP);}
+    "tail"  {return new Symbol(sym.TAIL);}
+    "head"  {return new Symbol(sym.HEAD);}
+
+
+
+
+
+
+        /// συμβολικούς τελεστές
 
         "+"        { return new Symbol(sym.PLUS); }
         "-"        { return new Symbol(sym.MINUS); }
@@ -71,10 +95,14 @@ Whitespace = [ \t\r\n]+
 
   {Whitespace} { /* Ignore */ }
 }
-
+/*
+Ακολουθίες διαφυγής (escape sequences).
+ */
 <COMMENT> {
   "<*"         { commentLevel++; }
   "*>"         { if (--commentLevel == 0) yybegin(YYINITIAL); }
+//<YYINITIAL>: Είναι η βασική "κατάσταση" του Lexer. Σημαίνει "διάβασε το πρόγραμμα κανονικά".
+
   [^*<]+       { /* Ignore */ }
   "*"          { /* Ignore */ }
   "<"          { /* Ignore */ }
